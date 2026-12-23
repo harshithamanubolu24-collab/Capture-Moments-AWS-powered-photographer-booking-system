@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capturing Moments — AWS-Powered Photographers Booking System</title>
+  <meta name="description" content="Discover verified professional photographers, explore curated portfolios, check real-time availability, and book photography sessions effortlessly on Capturing Moments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="Capturing Moments Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Capturing <em>Moments</em></span>
+          <span class="brand-sub">AWS-POWERED STUDIO BOOKING</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#explore" class="nav-link" data-nav="explore">Photographers</a>
+        <a href="#styling" class="nav-link" data-nav="styling">Attires &amp; Styling</a>
+        <a href="#portfolios" class="nav-link" data-nav="portfolios">Portfolios</a>
+        <a href="#aws" class="nav-link" data-nav="aws">AWS Cloud</a>
+        <a href="#dashboard" class="nav-link hidden" id="navDashboard" data-nav="dashboard">Dashboard</a>
+      </nav>
+
+      <div class="header-actions" id="headerActions">
+        <!-- Populated dynamically by JS -->
+      </div>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer hidden" id="mobileDrawer">
+      <nav class="mobile-nav-links">
+        <a href="#home" class="nav-link" data-nav="home">Home</a>
+        <a href="#explore" class="nav-link" data-nav="explore">Photographers</a>
+        <a href="#styling" class="nav-link" data-nav="styling">Attires &amp; Styling</a>
+        <a href="#portfolios" class="nav-link" data-nav="portfolios">Portfolios</a>
+        <a href="#aws" class="nav-link" data-nav="aws">AWS Cloud</a>
+        <a href="#dashboard" class="nav-link hidden" id="mobileNavDashboard" data-nav="dashboard">Dashboard</a>
+      </nav>
+      <div class="mobile-auth-actions" id="mobileAuthActions"></div>
+    </div>
+  </header>
+
+  <!-- Main SPA View Mount -->
+  <main id="appMain" class="app-main">
+    <!-- Dynamic views injected by js/app.js -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="brand">
+          <span class="brand-mark">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">Capturing <em>Moments</em></span>
+          </span>
+        </div>
+        <p class="footer-desc">
+          An editorial marketplace connecting discerning clients with verified photographers across India, architected for scale on Amazon Web Services.
+        </p>
+        <div class="aws-status-chip" id="footerAwsChip">
+          <span class="status-dot"></span>
+          <span>AWS Ready · Demo Mode (Local DynamoDB Simulation)</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#explore" data-nav="explore">Browse Photographers</a></li>
+          <li><a href="#portfolios" data-nav="portfolios">Portfolio Gallery</a></li>
+          <li><a href="#aws" data-nav="aws">AWS Architecture</a></li>
+          <li><a href="#" data-open-auth="register-photographer">Join as Photographer</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#explore" data-category-jump="Weddings">Weddings &amp; Pre-Wedding</a></li>
+          <li><a href="#explore" data-category-jump="Portraits">Editorial Portraits</a></li>
+          <li><a href="#explore" data-category-jump="Events">Galas &amp; Events</a></li>
+          <li><a href="#explore" data-category-jump="Maternity & Family">Maternity &amp; Family</a></li>
+          <li><a href="#explore" data-category-jump="Product & Brand">Product &amp; Brand</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>AWS Stack</h4>
+        <ul>
+          <li>Amazon S3 &amp; CloudFront</li>
+          <li>Amazon Cognito Auth</li>
+          <li>API Gateway &amp; Lambda</li>
+          <li>Amazon DynamoDB</li>
+          <li>Amazon SES &amp; SNS Alerts</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Capturing Moments. Built for seamless photography discovery &amp; booking.</p>
+      <p class="footer-demo-hint">Demo accounts available in the Sign In modal for instant evaluation.</p>
+    </div>
+  </footer>
+
+  <!-- Reusable Modal Overlay -->
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-dialog" id="modalDialog">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox Overlay -->
+  <div class="lightbox-backdrop hidden" id="lightboxBackdrop" role="dialog" aria-modal="true" aria-label="Portfolio Lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <div>
+          <h4 id="lightboxTitle"></h4>
+          <p id="lightboxMeta"></p>
+        </div>
+        <button class="btn btn-sm btn-accent" id="lightboxBookBtn">View Photographer</button>
+      </div>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (order matters; classic scripts so file:// works cleanly without CORS issues) -->
+  <script src="js/data.js"></script>
+  <script src="js/aws-config.js"></script>
+  <script src="js/dashboards.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
